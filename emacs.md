@@ -2,13 +2,18 @@ _Shortcuts_
 
 While I _may_ have explicitly installed a few extensions, it is more likely they were included by default in my [Spacemacs](http://spacemacs.org/) installation.
 
+### General
+
+```
+C-h     | help
+```
+
 ### File Management
 
 ```
 C-x C-f | find file, open file
 C-x k   | kill buffer
 C-g     | cancel
-
 ```
 
 ### Cursor Movement
@@ -16,6 +21,7 @@ C-g     | cancel
 ```
 M-S-<   | Beginning of file
 M-S->   | End of file
+C-S-_   | Undo
 ```
 
 ### Viewports
@@ -31,4 +37,5 @@ C-x 0   | collapse the current viewport
 
 ```
 M-m f t | toggle neo tree
+Enter   | open file in _last_ buffer
 ```
