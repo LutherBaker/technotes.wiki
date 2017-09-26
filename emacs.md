@@ -1,13 +1,17 @@
 ### Shortcuts
 
-Standard
+While I _may_ have explicitly installed them, the extensions listed herein are likely part of Spacemacs.
+
+Standard Emacs
+
 ```
 C-x C-f | find file, open file
 C-x k   | kill buffer
 C-g cancel
 ```
 
-Spacemacs
+[NeoTree](https://www.emacswiki.org/emacs/NeoTree)
+
 ```
 M-m f t | toggle neo tree
 ```
