@@ -11,6 +11,13 @@ C-g     | cancel
 
 ```
 
+### Cursor Movement
+
+```
+M-S-<   | Beginning of file
+M-S->   | End of file
+```
+
 ### Viewports
 
 ```
