@@ -1,6 +1,6 @@
 _Shortcuts_
 
-While I _may_ have explicitly installed them, the extensions listed herein are likely part of Spacemacs.
+While I _may_ have explicitly installed a few extensions, it is more likely they are included by default in my [Spacemacs](http://spacemacs.org/) installation.
 
 ### Standard
 
