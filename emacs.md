@@ -1,5 +1,13 @@
 Shortcuts
 
-`C-x-f` open file
+Standard
+```
+C-x C-f | find file, open file
+C-x k   | kill buffer
+C-g cancel
+```
 
-`C-x-k` kill buffer
+Spacemacs
+```
+M-m f t | toggle neo tree
+```
