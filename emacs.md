@@ -1,7 +1,5 @@
 Shortcuts
 
-```
-C-x-f: open file
-```
+`C-x-f` open file
 
-`C-x-k: kill buffer`
+`C-x-k` kill buffer
