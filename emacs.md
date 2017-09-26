@@ -1,4 +1,4 @@
-**Shortcuts**
+_Shortcuts_
 
 While I _may_ have explicitly installed them, the extensions listed herein are likely part of Spacemacs.
 
