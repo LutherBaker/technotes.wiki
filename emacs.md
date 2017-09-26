@@ -2,13 +2,22 @@ _Shortcuts_
 
 While I _may_ have explicitly installed a few extensions, it is more likely they were included by default in my [Spacemacs](http://spacemacs.org/) installation.
 
-### Standard
+### File Management
 
 ```
 C-x C-f | find file, open file
 C-x k   | kill buffer
 C-g     | cancel
-C-x o   | jump to _next_ buffer
+
+```
+
+### Viewports
+
+```
+C-x o   | move cursor to _next_ viewport
+C-x 2   | split the current viewport vertically
+C-x 3   | split the current viewport horizontally
+C-x 0   | collapse the current viewport
 ```
 
 ### [NeoTree](https://www.emacswiki.org/emacs/NeoTree)
