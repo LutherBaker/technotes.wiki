@@ -37,5 +37,7 @@ C-x 0   | collapse the current viewport
 
 ```
 M-m f t | toggle neo tree
-Enter   | open file in _last_ buffer
+Enter   | open file in last buffer
+-       | split the last buffer vertically and open in the bottom
+|       | split the last buffer horizontally and open on the right
 ```
