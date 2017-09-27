@@ -24,6 +24,13 @@ M-S->   | End of file
 C-S-_   | Undo
 ```
 
+### Selection
+
+```
+C-space | mark
+C-M-\   | indent
+```
+
 ### Viewports
 
 ```
