@@ -5,15 +5,16 @@ While I _may_ have explicitly installed a few extensions, it is more likely they
 ### General
 
 ```
+C-g     | cancel current action
 C-h     | help
 ```
 
-### File Management
+### Buffers
 
 ```
-C-x C-f | find file, open file
+C-x C-f | find file, open file, load file into buffer
 C-x k   | kill buffer
-C-g     | cancel
+C-x b   | swap buffer
 ```
 
 ### Cursor Movement
@@ -45,13 +46,13 @@ C-space | mark
 C-M-\   | indent
 ```
 
-### Viewports
+### Windows
 
 ```
-C-x o   | move cursor to _next_ viewport
-C-x 2   | split the current viewport vertically
-C-x 3   | split the current viewport horizontally
-C-x 0   | collapse the current viewport
+C-x o   | move cursor to _next_ window
+C-x 2   | split the current window vertically
+C-x 3   | split the current window horizontally
+C-x 0   | collapse the current window
 ```
 
 ### [NeoTree](https://www.emacswiki.org/emacs/NeoTree)
