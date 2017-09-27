@@ -19,15 +19,26 @@ C-g     | cancel
 ### Cursor Movement
 
 ```
-M-S-<   | Beginning of file
-M-S->   | End of file
-C-S-_   | Undo
+M-S-<   | beginning of file
+M-S->   | end of file
+```
+
+### Editing
+
+```
+C-d     | delete current character
+C-S-_   | undo
 ```
 
 ### Selection
 
 ```
 C-space | mark
+```
+
+### Formatting
+
+```
 C-M-\   | indent
 ```
 
@@ -48,4 +59,13 @@ Enter   | open file in last buffer
 -       | split the last buffer vertically and open in the bottom
 |       | split the last buffer horizontally and open on the right
 C-c C-r | rename or move item
+```
+### Actions
+
+Select from a point to end of file
+
+```
+Place cursor to a point (C-n ... C-f ... C-b ...)
+Mark the point (C-space)
+Move to end of file (M-S->)
 ```
