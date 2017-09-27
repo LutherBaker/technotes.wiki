@@ -26,12 +26,16 @@ M-S-<   | beginning of file
 M-S->   | end of file
 M-b     | back a word
 M-f     | forward a word
+C-e     | end of line
+C-a     | beginning of line
 ```
 
 ### Editing
 
 ```
 C-d     | delete current character
+M-d     | delete word to the right
+C-k     | delete to end of line
 ```
 
 ### Clipboard
