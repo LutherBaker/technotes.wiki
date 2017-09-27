@@ -24,6 +24,8 @@ C-x b   | swap buffer
 ```
 M-S-<   | beginning of file
 M-S->   | end of file
+M-b     | back a word
+M-f     | forward a word
 ```
 
 ### Editing
