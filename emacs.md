@@ -35,6 +35,7 @@ C-a     | beginning of line
 ```
 C-d     | delete current character
 M-d     | delete word to the right
+M-del   | delete word to left
 C-k     | delete to end of line
 ```
 
