@@ -1,2 +1,5 @@
-Welcome to the technotes wiki!
+Welcome to the Technotes wiki!
+
+Text Editors
 - [Emacs](emacs)
+- [Vim](vim)
