@@ -14,6 +14,7 @@ C-h     | help
 
 ```
 C-x C-f | find file, open file, load file into buffer
+C-x s   | save buffer
 C-x k   | kill buffer
 C-x b   | swap buffer
 ```
