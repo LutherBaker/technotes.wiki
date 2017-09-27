@@ -27,6 +27,9 @@ M-S->   | end of file
 
 ```
 C-d     | delete current character
+C-w     | cut (wipe)
+M-w     | copy
+C-y     | paste
 C-S-_   | undo
 ```
 
