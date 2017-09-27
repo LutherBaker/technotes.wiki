@@ -6,6 +6,7 @@ While I _may_ have explicitly installed a few extensions, it is more likely they
 
 ```
 C-g     | cancel current action
+C-S-_   | undo
 C-h     | help
 ```
 
@@ -28,16 +29,15 @@ M-S->   | end of file
 
 ```
 C-d     | delete current character
-C-w     | cut (wipe)
-M-w     | copy
-C-y     | paste
-C-S-_   | undo
 ```
 
-### Selection
+### Clipboard
 
 ```
 C-space | mark
+C-w     | cut (wipe)
+M-w     | copy
+C-y     | paste
 ```
 
 ### Formatting
