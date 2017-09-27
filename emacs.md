@@ -8,6 +8,7 @@ While I _may_ have explicitly installed a few extensions, it is more likely they
 C-g     | cancel current action
 C-S-_   | undo
 C-h     | help
+C-x-c   | shutdown
 ```
 
 ### Buffers
@@ -75,6 +76,7 @@ M-m f t | toggle neo tree
 Enter   | open file in last buffer
 -       | split the last buffer vertically and open in the bottom
 |       | split the last buffer horizontally and open on the right
+C-c C-n | create a new file
 C-c C-r | rename or move item
 ```
 ### Actions
