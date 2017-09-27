@@ -38,6 +38,11 @@ M-d     | delete word to the right
 M-del   | delete word to left
 C-k     | delete to end of line
 ```
+### Search
+
+```
+C-s ... | search for string
+```
 
 ### Clipboard
 
