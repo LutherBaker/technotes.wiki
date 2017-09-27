@@ -6,7 +6,7 @@ C-w s     | split window horizontally
 C-w v     | split window vertically
 C-w c     | close current window
 C-w w     | goto next window
-C-w p     | goto next window
+C-w p     | goto prev window
 C-w up    | go up a window
 C-w right | go right a window
 C-w down  | go down a window
