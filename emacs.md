@@ -47,4 +47,5 @@ M-m f t | toggle neo tree
 Enter   | open file in last buffer
 -       | split the last buffer vertically and open in the bottom
 |       | split the last buffer horizontally and open on the right
+C-c C-r | rename or move item
 ```
